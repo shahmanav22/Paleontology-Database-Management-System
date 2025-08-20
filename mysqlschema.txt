@@ -1,0 +1,24 @@
+CREATE DATABASE paleodb;
+
+USE paleodb;
+
+CREATE TABLE fossils (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    species VARCHAR(100),
+    age_period VARCHAR(50),
+    discovery_year INT
+);
+
+CREATE TABLE paleontologists (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    specialty VARCHAR(100),
+    contribution VARCHAR(200)
+);
+
+CREATE TABLE fossil_discoveries (
+    paleontologist_id INT,
+    fossil_id INT,
+    year_discovered INT
+);
