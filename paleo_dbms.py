@@ -2,10 +2,10 @@ import mysql.connector
 
 # Connect to MySQL
 mydb = mysql.connector.connect(
-    host="localhost",
-    user="root",       # change if your username differs
-    password="admin",  # change to your MySQL password
-    database="paleodb"
+    host= "localhost",
+    user= #enter your username,
+    password= #enter your password,
+    database= #enter your database name
 )
 
 mycursor = mydb.cursor()
@@ -73,3 +73,4 @@ while True:
 
     else:
         print("❌ Invalid choice!")
+
